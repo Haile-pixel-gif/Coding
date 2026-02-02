@@ -1,0 +1,16 @@
+.title{
+    text-align: center;
+    color: rgb(0, 0, 172);
+}
+
+.button {
+  border: none;
+  border-radius: 5px;
+  background-color: blue;
+  color: white;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: rgb(11, 97, 182);
+}
